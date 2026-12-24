@@ -1,0 +1,39 @@
+packages/ng-primitives/tag-input/src/tag-input/tag-input-state.ts
+  s_0630e0442a4743::t_749747f8d9589a 354-358,363
+  s_0630e0442a4743::t_00c7182655ed8a 188-189,345-351,371-372,374,377-379,386-388
+  s_0630e0442a4743::t_a3fcb192242cbb 352-353
+packages/ng-primitives/tag-input/src/tag-input/tests/tag-input-primitive.test.ts
+  s_0630e0442a4743::t_311adcb7f3178b 877-888
+  s_0630e0442a4743::t_c428af6b13e3b5 1067-1081
+  s_0630e0442a4743::t_7bbaf11db7d98f 1262-1326,1735
+  s_0630e0442a4743::t_047bfd9835175d 876,889-904
+  s_0630e0442a4743::t_b4dc47984ffe32 1082-1098
+apps/documentation/src/app/examples/tag-input/tag-input-validation.tailwind.example.ts
+  s_0630e0442a4743::t_749747f8d9589a 30,55,61,70
+  s_0630e0442a4743::t_9db173ca999a25 35-38
+apps/documentation/src/app/examples/tag-input/tag-input.tailwind.example.ts
+  s_0630e0442a4743::t_749747f8d9589a 29,44,50,59
+packages/ng-primitives/tag-input/src/tag-input-field/tag-input-field-state.ts
+  s_0630e0442a4743::t_9db173ca999a25 74-75
+  s_0630e0442a4743::t_311adcb7f3178b 70-73
+apps/documentation/src/app/examples/tag-input/tag-input-validation.example.ts
+  s_0630e0442a4743::t_9db173ca999a25 80
+apps/documentation/src/app/pages/(documentation)/primitives/tag-input.md
+  s_0630e0442a4743::t_dca0461fb3f2b5 195
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c591a4ecf846904d2aa32b33c8ba733f4bb53e8f",
+  "prompts": {},
+  "sessions": {
+    "s_0630e0442a4743": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "07284615-9886-436d-9ff7-2aaf5bb6f972",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Subash Shrestha <subash.shrestha@itonics-innovation.com>"
+    }
+  }
+}
