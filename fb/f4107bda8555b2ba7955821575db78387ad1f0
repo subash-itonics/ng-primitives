@@ -1,0 +1,24 @@
+packages/ng-primitives/tag-input/src/tag-input/tests/tag-input-primitive.test.ts
+  s_0630e0442a4743::t_b32cfdb919221f 1459-1461,1464-1480,1482-1483,1485-1489
+  s_0630e0442a4743::t_b93220bea15464 1462-1463
+  s_0630e0442a4743::t_0d42aa419bb69a 1458,1481,1484
+packages/ng-primitives/tag-input/src/tag-input/tag-input-state.ts
+  s_0630e0442a4743::t_3af5fc880e51c4 228,409,420,425
+  s_0630e0442a4743::t_38e0b6cc7206da 407-408,410-417
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fbf4107bda8555b2ba7955821575db78387ad1f0",
+  "prompts": {},
+  "sessions": {
+    "s_0630e0442a4743": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "07284615-9886-436d-9ff7-2aaf5bb6f972",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Subash Shrestha <subash.shrestha@itonics-innovation.com>"
+    }
+  }
+}
