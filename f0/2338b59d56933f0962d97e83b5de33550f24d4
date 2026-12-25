@@ -1,0 +1,47 @@
+apps/components/src/app/pages/reusable-components/tag-input/tag-input.ts
+  s_0630e0442a4743::t_4ac206d4e23fd2 99-101
+apps/documentation/src/app/examples/tag-input/tag-input-validation.example.ts
+  s_0630e0442a4743::t_4ac206d4e23fd2 129-131
+packages/ng-primitives/tag-input/src/tag-input-item/tag-input-item-state.ts
+  s_0630e0442a4743::t_fd46fee9f04759 124-133
+packages/ng-primitives/tag-input/src/tag-input/tag-input-state.ts
+  s_0630e0442a4743::t_fd46fee9f04759 92-96,280-288,567
+  s_0630e0442a4743::t_7e6408dbdbfdaf 149,152-153,395,463,493
+  s_0630e0442a4743::t_063d27e5c22894 378-382,385,396,466
+  s_0630e0442a4743::t_6df9380ba65658 289-290
+packages/ng-primitives/tag-input/src/tag-input/tests/tag-input-primitive.test.ts
+  s_0630e0442a4743::t_bf63b1993eaf98 1305-1306,1308-1317,1319-1334
+  s_0630e0442a4743::t_66afac7c641d91 1307,1318
+  s_0630e0442a4743::t_8989661e662e72 1081,1085-1086,1093-1094
+  s_0630e0442a4743::t_74df95aaf60a4a 2098-2113
+  s_0630e0442a4743::t_98e512f195e6c1 1078-1080,1082-1084,1087-1092,1095-1120
+  s_0630e0442a4743::t_bfaafe275204b4 1443-1461,1682,2222
+  s_0630e0442a4743::t_7e7ef40243eb96 203-222,1370,1668-1681,2187-2221
+  s_0630e0442a4743::t_acacc9bb28b49d 1683
+apps/documentation/src/app/examples/tag-input/tag-input-validation.tailwind.example.ts
+  s_0630e0442a4743::t_4ac206d4e23fd2 57,61
+apps/documentation/src/app/examples/tag-input/tag-input.example.ts
+  s_0630e0442a4743::t_4ac206d4e23fd2 114-116
+apps/documentation/src/app/pages/(documentation)/primitives/tag-input.md
+  s_0630e0442a4743::t_fd46fee9f04759 225
+packages/ng-primitives/schematics/ng-generate/templates/tag-input/tag-input.__fileSuffix@dasherize__.ts.template
+  s_0630e0442a4743::t_74df95aaf60a4a 101-103
+apps/documentation/src/app/examples/tag-input/tag-input.tailwind.example.ts
+  s_0630e0442a4743::t_4ac206d4e23fd2 46,50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f02338b59d56933f0962d97e83b5de33550f24d4",
+  "prompts": {},
+  "sessions": {
+    "s_0630e0442a4743": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "07284615-9886-436d-9ff7-2aaf5bb6f972",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Subash Shrestha <subash.shrestha@itonics-innovation.com>"
+    }
+  }
+}
