@@ -1,0 +1,19 @@
+packages/ng-primitives/tag-input/src/tag-input/tests/tag-input-primitive.test.ts
+  s_0630e0442a4743::t_1d361e56ed0c09 212-213,217-219,221-222
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5fcba5d1e260bc2f02776fec61aa9218b42fc2c3",
+  "prompts": {},
+  "sessions": {
+    "s_0630e0442a4743": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "07284615-9886-436d-9ff7-2aaf5bb6f972",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Subash Shrestha <subash.shrestha@itonics-innovation.com>"
+    }
+  }
+}
