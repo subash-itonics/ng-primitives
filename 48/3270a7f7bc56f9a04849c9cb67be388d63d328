@@ -1,0 +1,82 @@
+packages/ng-primitives/schematics/ng-generate/templates/tag-input/tag-input.__fileSuffix@dasherize__.ts.template
+  s_0630e0442a4743::t_5eb1061161068e 11,33-40,46-51,101-103
+  s_0630e0442a4743::t_9535757358bc29 43,193
+  s_0630e0442a4743::t_a5b6441e86be92 104-105
+packages/ng-primitives/tag-input/src/tag-input/tests/tag-input-forms.fixture.ts
+  s_0630e0442a4743::t_c78c0c9255f681 9
+  s_0630e0442a4743::t_9b737af0873bc7 35-41,47-50
+  s_0630e0442a4743::t_9535757358bc29 44
+apps/documentation/src/app/pages/(documentation)/primitives/tag-input.md
+  s_0630e0442a4743::t_5eb1061161068e 22,37-40,48-49,59-62,152-155,193,205-207,209
+packages/ng-primitives/tag-input/src/tag-input-item/tag-input-item-state.ts
+  s_0630e0442a4743::t_9b737af0873bc7 1,3,14,73-74,87,91-99
+  s_0630e0442a4743::t_cf797638fc4293 34-37,60-61,78-84,140
+  s_0630e0442a4743::t_b31d9c376fff69 33,62,100
+apps/documentation/src/app/examples/tag-input/tag-input-validation.example.ts
+  s_0630e0442a4743::t_e1dfc213026491 9,23,46-51,129-131
+  s_0630e0442a4743::t_8d97879a820912 132-133
+packages/ng-primitives/tag-input/src/tag-input-item-remove/tag-input-item-remove-state.ts
+  s_0630e0442a4743::t_b3c5fb5b929b4b 43-45
+  s_0630e0442a4743::t_cf797638fc4293 54
+packages/ng-primitives/tag-input/src/index.ts
+  s_0630e0442a4743::t_111eaa08e5a7ae 47-55
+packages/ng-primitives/tag-input/src/tag-input-item-cell/tag-input-item-cell.ts
+  s_0630e0442a4743::t_111eaa08e5a7ae 1-3,8-13,15
+  s_0630e0442a4743::t_9b737af0873bc7 4-7,14
+packages/ng-primitives/tag-input/src/config/tag-input-config.ts
+  s_0630e0442a4743::t_9b737af0873bc7 9-13,18
+apps/documentation/src/app/examples/tag-input/tag-input.example.ts
+  s_0630e0442a4743::t_e4434e3e1a04f9 9,22,40-45,114-116
+  s_0630e0442a4743::t_91e2be990051f7 117-118
+packages/ng-primitives/tag-input/src/tag-input/tag-input-state.ts
+  s_0630e0442a4743::t_a646a293596690 327-328,348-350,353,359-371,377-379,383-385,417
+  s_0630e0442a4743::t_4e68d60bcd47ed 382,426
+  s_0630e0442a4743::t_e0a103e95c3978 405-416,419-423,433-455,457-487
+  s_0630e0442a4743::t_e0166040fb3b1b 144-150,196,351-352,354-358,372-376
+  s_0630e0442a4743::t_b309a1bde058f6 380-381,424-425,427-432
+  s_0630e0442a4743::t_ad73844ad10c59 418
+packages/ng-primitives/tag-input/src/tag-input-item-remove/tag-input-item-remove.ts
+  s_0630e0442a4743::t_d610fd5c107259 21
+packages/ng-primitives/tag-input/src/tag-input/tests/tag-input-primitive.test.ts
+  s_0630e0442a4743::t_13046f272969b5 1584-1597
+  s_0630e0442a4743::t_a214b6e5d459e6 1204-1278,1343-1357
+  s_0630e0442a4743::t_68b7878c67761b 1598-1614
+  s_0630e0442a4743::t_0a6901d31b571a 1279,1310-1315,1321-1330,1332-1342
+  s_0630e0442a4743::t_9d8a49667ab95f 1280-1309,1316-1320,1331
+  s_0630e0442a4743::t_b3c5fb5b929b4b 1533-1547,1969-1970,1972,1974,1977-1978,1980,1982
+  s_0630e0442a4743::t_eedae5dddacbdb 1564-1583
+  s_0630e0442a4743::t_b4cb9379fca515 1761-1784
+  s_0630e0442a4743::t_077b47c3d0f679 10,21,77-80,147,150,152-200
+packages/ng-primitives/tag-input/src/tag-input-list/tag-input-list-state.ts
+  s_0630e0442a4743::t_9b737af0873bc7 34-36
+packages/ng-primitives/tag-input/src/tag-input-item-cell/tag-input-item-cell-state.ts
+  s_0630e0442a4743::t_9b737af0873bc7 1-2,4-6,9-11,19-28
+  s_0630e0442a4743::t_111eaa08e5a7ae 3,7-8,12-18
+apps/documentation/src/app/examples/tag-input/tag-input.tailwind.example.ts
+  s_0630e0442a4743::t_e1dfc213026491 9,22,50-58
+apps/components/src/app/pages/reusable-components/tag-input/tag-input.ts
+  s_0630e0442a4743::t_e4434e3e1a04f9 11,33-40,46-51,99-101
+  s_0630e0442a4743::t_9535757358bc29 43,191
+  s_0630e0442a4743::t_1fe6fb7d90c1f1 102-103
+apps/documentation/src/app/examples/tag-input/tag-input-validation.tailwind.example.ts
+  s_0630e0442a4743::t_e1dfc213026491 9,23,61-69
+packages/ng-primitives/tag-input/src/tag-input/tests/tag-input-forms.test.ts
+  s_0630e0442a4743::t_3a75b9344f4ff5 463-475
+  s_0630e0442a4743::t_9535757358bc29 195-206
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "483270a7f7bc56f9a04849c9cb67be388d63d328",
+  "prompts": {},
+  "sessions": {
+    "s_0630e0442a4743": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "07284615-9886-436d-9ff7-2aaf5bb6f972",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Subash Shrestha <subash.shrestha@itonics-innovation.com>"
+    }
+  }
+}
